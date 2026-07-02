@@ -13,7 +13,7 @@ cask "ai-footprint" do
   # The footprint engine (bash + python + tokscale) is NOT bundled — it comes from
   # these formula deps. See desktop/README.md.
   depends_on formula: ["jq", "node"]
-  depends_on macos: ">= :ventura" # macOS 13+ (SMAppService launch-at-login)
+  depends_on macos: :ventura # macOS 13+ (SMAppService launch-at-login)
 
   app "AI Footprint.app"
 
